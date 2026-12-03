@@ -1,0 +1,8 @@
+GTFSzone:
+  description: Members of the GTFS.zone project
+  maintainer:
+    - maxtkc
+  repos:
+    # gtfs-zone-editor: admin
+    # GitHub Team Management
+    openrail-org-config: push
