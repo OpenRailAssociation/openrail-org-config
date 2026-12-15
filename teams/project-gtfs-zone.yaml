@@ -3,6 +3,6 @@ GTFSzone:
   maintainer:
     - maxtkc
   repos:
-    # gtfs-zone-editor: admin
+    gtfs-zone-editor: admin
     # GitHub Team Management
     openrail-org-config: push
