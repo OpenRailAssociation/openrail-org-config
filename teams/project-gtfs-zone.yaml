@@ -6,3 +6,5 @@ GTFSzone:
     gtfs-zone-editor: admin
     # GitHub Team Management
     openrail-org-config: push
+    # DNS records
+    openrail-dns: push
