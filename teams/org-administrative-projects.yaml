@@ -21,6 +21,15 @@ Compliance Assistant:
     compliance-assistant: maintain
     purl-tools: maintain
 
+Calendar Orga:
+  parent: Administrative Projects
+  description: Maintainers of https://github.com/OpenRailAssociation/calendar-orga
+  # Sync with https://github.com/OpenRailAssociation/calendar-orga/blob/main/MAINTAINERS.md
+  member:
+    - mxmehl
+  repos:
+    calendar-orga: maintain
+
 OpenRail GitHub Organization Config:
   parent: Administrative Projects
   description: Maintainers of https://github.com/OpenRailAssociation/openrail-org-config
